@@ -1,0 +1,25 @@
+<script>
+    var myArray = [];    // blank array
+  
+    function addItem() {
+      var value = document.getElementById('inputBox').value;
+      if (value !== "") {
+        myArray.push(value);
+        document.getElementById('inputBox').value = "";
+      }
+    }
+  
+    function displayItems() {
+      var result = "";
+      for (var i = 0; i < myArray.length; i++) {
+        result += "Element " + i + " = " + myArray[i] + "\n";
+      }
+      document.getElementById('q11-output').innerText = result;
+    }
+  </script>
+  
+  <input type="text" id="inputBox" title="Enter item" />
+  <button onclick="addItem()">Add</button>
+  <button onclick="displayItems()">Display</button>
+  
+  <div id="q11-output"></div>

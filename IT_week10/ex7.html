@@ -1,0 +1,19 @@
+<script>
+    var names  = ["Name 1", "Name 2", "Name 3", "Name 4"];
+    var images = ["1.jpg",  "2.jpg",  "3.jpg",  "4.jpg" ];
+  
+    var html = "<table>";
+    html += "<tr><th>S.N.</th><th>Name</th><th>Image</th></tr>";
+  
+    for (var i = 0; i < names.length; i++) {
+      var bgColor = (i % 2 === 0) ? "#e8f6fb" : "#ffffff";
+      html += "<tr style='background:" + bgColor + ";'>";
+      html += "<td>" + (i + 1)    + "</td>";
+      html += "<td>" + names[i]   + "</td>";
+      html += "<td>" + images[i]  + "</td>";
+      html += "</tr>";
+    }
+  
+    html += "</table>";
+    document.write(html);
+  </script>

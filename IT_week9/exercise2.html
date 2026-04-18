@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>week9</title>
+    <style>
+        body{
+            background: #00bfff;
+            font-family: Verdana;
+            margin: 0;
+        }
+        .container{
+            width: 920px; border: 3px solid black ; margin: 40px auto ;
+            background: white;
+        }
+        header{
+            background: #ccaa66; color: #330000; text-align: center;
+            font-size: 32px; font-weight: bold; padding: 18px; border-bottom: 2px solid black;
+
+        }
+        .content{
+            display: flex; 
+        }
+        nav{
+            width: 200px; background: #e8d882; padding: 30px; border-right: 2px solid black;
+            
+            
+        }
+        nav a{
+            text-decoration: none; color:blue ; display: block;
+            margin-bottom: 15px; font-size: large;
+        }
+        main{
+            background: #f1e8b0; color: #330000; flex: 1; 
+            padding:20px; position: relative;  font-size: 16px;
+           
+        }
+        main img{
+            position: absolute; top: 80px; right:15px; width: 180px;
+        }
+        footer{
+            font-size: 10px; background: #ccaa66; padding: 15px; text-align: center;
+            border-top: 2px solid black;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            Stinky Pete's Pirate Tavern
+        </header>
+        <div class="content">
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">Grog</a>
+            <a href="#">Shanties</a>
+            <a href="#">Become a <br> swab</a>
+        </nav>
+        <main>
+            <p>
+                Avast mates! Here ye"ll be findin' all these delights...
+            </p>
+            <ul>
+                <li>Great grog</li>
+                <li>All the rum you can drink</li>
+                <li>Good honest pirate fare like weevily <br>
+                    biscuits and stewed rat </li>
+                <li>Wenches and swabs for every taste</li>
+                <li>Sally seadogs singin' shanties</li>
+                <li>...</li>
+            </ul>
+            <p>
+                Berth 23 <br>
+                Nottingham Docks <br>
+                0115 9324567
+            </p>
+            <img src="pirateimage.png" alt="pirate">
+
+        </main>
+        </div>
+        <footer>
+            copyright © 2011 Stinky Pete's Pirate Tavern <br>
+            <a href="#">anonymous@gmail.com</a>
+        </footer>
+
+    </div>
+
+
+    
+</body>
+</html>
